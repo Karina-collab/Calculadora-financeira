@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de gastos</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap');
+    </style>
+    
+</head>
+<body>
+
+    <h1>Calculadora financeira</h1>
+
+    <h2>Tenha controle da sua vida financeira e viva bem!</h2>
+
+<div class="layout-principal">
+  
+  <!-- PARTE DE CIMA: Conteúdos laterais/paralelos -->
+  <div class="parte-superior">
+
+    <div class="conteudo-esquerda">
+
+      <div class="lista"> 
+       <div id="lista"></div>
+      </div>
+
+      <button id="calcular">Calcular</button>
+      <div class="resultado" id="resultado"></div>
+
+      </div>
+    
+    <div class="meu-select">
+
+    <label>Renda mensal: <input type="number" id="renda"></label> 
+
+   <label>Gasto mensal: <select name="categoria" id="categoria">
+    <option value="combustível">Combustível</option>
+    <option value="alimentação">Alimentação</option>
+    <option value="transporte">Transporte</option>
+    <option value="gás">Gás</option>
+    <option value="aluguel-casa">Aluguel de casa</option>
+    <option value="aluguel-garagem">Aluguel de garagem</option>
+    <option value="passeio">Passeio</option>
+    <option value="água">Água</option>
+    <option value="luz">Luz</option>
+    <option value="internet">Internet</option>
+    <option value="streaming">Streamings</option>
+    
+   </select></label> 
+
+   <label>Valor: <input type="number" id="valor"></label>
+   <button id="adicionar">Adicionar</button>
+
+
+   </div>
+
+  </div>
+
+</div>
+
+   
+
+
+
+
+
+   <script src="script.js"></script>
+</body>
+</html>
